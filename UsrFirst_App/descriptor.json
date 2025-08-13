@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "93b4d2fb-ffc4-4f8b-ae80-4a52eae93c3f",
+    "Name": "UsrFirst_App",
+    "Type": 1,
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrFirst_App.csproj",
+    "DependsOn": []
+  }
+}
